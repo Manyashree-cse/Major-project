@@ -1,0 +1,104 @@
+/* Basic styling for BioVote */
+body, html {
+  height: 100%;
+  font-size: 1.1rem; /* increased global font size */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.bg-gif {
+  background: url('/static/images/background.gif') center center / cover no-repeat fixed;
+  min-height: 100vh;
+}
+
+/* Sidebar / Hamburger */
+.sidebar {
+  width: 250px;
+  position: fixed;
+  left: -260px;
+  top: 0;
+  height: 100%;
+  background: #1b1f27;
+  color: #fff;
+  transition: left 0.25s ease;
+  padding-top: 60px;
+  z-index: 1050;
+  font-size: 1.1rem; /* slightly larger text */
+}
+.sidebar.show {
+  left: 0;
+}
+.sidebar a {
+  color: #fff;
+  display: block;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* Hamburger button */
+.btn-hamburger {
+  border: none;
+  background: transparent;
+  font-size: 1.6rem;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* Topbar */
+.topbar {
+  height: 56px;
+  background: #2a2f3a;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 16px;
+  font-size: 1.1rem;
+}
+
+/* Main container */
+.container-main {
+  margin-left: 16px;
+  padding: 20px;
+  min-height: calc(100vh - 100px); /* ensures footer stays below */
+}
+
+/* Cards */
+.card-stats {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  font-size: 1.05rem;
+}
+
+/* Footer */
+.footer {
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+  background: #11161a;
+  position: relative; /* changed from fixed to relative */
+  bottom: 0;
+  width: 100%;
+  font-size: 1.1rem;
+  margin-top: 40px; /* ensures spacing from content */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 220px;
+  }
+  .sidebar a {
+    font-size: 1rem;
+  }
+  .topbar {
+    font-size: 1rem;
+  }
+}

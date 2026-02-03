@@ -1,0 +1,26 @@
+{
+    // Default Python environment manager
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+
+    // List of Python projects (empty for now)
+    "python-envs.pythonProjects": [],
+
+    // Extra paths for Python analysis (useful for imports from custom folders)
+    "python.analysis.extraPaths": [
+        "./utils"
+    ],
+
+    // Optional: set the Python interpreter path if you have a specific one
+    // "python.pythonPath": "C:/Users/YourUserName/.virtualenvs/myenv/Scripts/python.exe",
+
+    // Optional: enable Pylance for better analysis
+    "python.languageServer": "Pylance",
+
+    // Optional: auto-format on save
+    "editor.formatOnSave": true,
+
+    // Optional: linting settings
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true,
+    "python.linting.flake8Enabled": true
+}
